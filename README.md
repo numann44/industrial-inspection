@@ -14,9 +14,9 @@ This project connects audited industrial images, reproducible training, separate
 
 **Latest completed follow-up:** the [two-run learned image-decision comparison](docs/results/KSDD2_DECISION_RESULTS.md) detects **104/110 defects**, with **102/894 normal false alarms** and **0.8347 native pixel AP**. Its validation gate passed, but the original-test false-alarm target still failed. These reused-test results are exploratory; neither new weight replaces v0.1.0. The bounded architecture search is closed, and further independent reliability claims need new acquisition data.
 
-[![Actual hosted v0.1.0 app showing the selected surface model, measured counts and limitations](docs/images/live-study-v0.1.0.png)](https://numan-industrial-inspection.streamlit.app/)
+[![Interactive live demo walkthrough — KolektorSDD2 & MVTec AD inspection workbench](docs/images/industrial-inspection-demo.gif)](https://numan-industrial-inspection.streamlit.app/)
 
-Actual hosted app, captured October 4, 2026. The displayed 10.0% false-alarm rate is rounded from **89/894 = 9.955%**; the page retains the exact counts, uncertainty and robustness limitations.
+**[Launch Live Streamlit Demo →](https://numan-industrial-inspection.streamlit.app/)** · Animated walkthrough captured from the live hosted v0.1.0 app (static snapshot retained at `docs/images/live-study-v0.1.0.png`). The displayed 10.0% false-alarm rate is rounded from **89/894 = 9.955%**; the page retains the exact counts, uncertainty and robustness limitations.
 
 ## Published v0.1.0 results at frozen thresholds
 
